@@ -1,0 +1,21 @@
+question_id,question_text,trait_code,trait_name,weight,branch_relevance,difficulty
+Q1,"I enjoy working close to hardware rather than only writing code",T2,Hardware Inclination,0.85,EEE/ECE/ME,medium
+Q2,"I prefer decisions based on data and logic rather than intuition",T1,Logical & Analytical Thinking,0.9,CSE/IT,low
+Q3,"I am curious about how software or apps work behind the scenes",T3,Software & Abstraction,0.85,CSE/IT,low
+Q4,"I enjoy analyzing how mechanical systems behave under changing conditions",T4,Mechanical Reasoning,0.9,ME,medium
+Q5,"I enjoy learning new technologies on my own",T7,Self Learning & Persistence,0.8,ALL,low
+Q6,"I like understanding how machines or physical systems operate",T4,Mechanical Reasoning,0.85,ME,medium
+Q7,"I am interested in how databases store and retrieve large amounts of data",T3,Software & Abstraction,0.8,CSE/IT,medium
+Q8,"I prefer structured problem statements over open-ended creative tasks",T1,Logical & Analytical Thinking,0.75,CSE/IT,low
+Q9,"I enjoy understanding how noise affects signal quality",T6,Signals & Communication,0.9,ECE,high
+Q10,"I am comfortable sitting for long hours solving problems on a computer",T7,Persistence & Focus,0.75,CSE/IT,low
+Q11,"I enjoy working with circuits, electronic components, or hardware kits",T2,Hardware Inclination,0.9,EEE/ECE,medium
+Q12,"I enjoy breaking complex problems into smaller, logical steps",T1,Logical & Analytical Thinking,0.9,CSE/IT,low
+Q13,"I am curious about how electricity is generated, transmitted, and distributed",T5,Electrical & Power Systems,0.9,EEE,medium
+Q14,"I enjoy designing layouts, visuals, or user experiences",T9,Creativity & Design,0.75,CSE/UI,low
+Q15,"I am interested in how signals, networks, or communication systems work",T6,Signals & Communication,0.85,ECE,medium
+Q16,"I enjoy analyzing voltage, current, or power relationships in electrical systems",T5,Electrical & Power Systems,0.9,EEE,medium
+Q17,"I like puzzles, coding challenges, or logic-based games",T1,Logical & Analytical Thinking,0.85,CSE/IT,low
+Q18,"I enjoy thinking about motion, forces, or energy transfer in physical systems",T4,Mechanical Reasoning,0.9,ME,medium
+Q19,"I enjoy integrating different software tools or platforms together",T3,Software Systems Thinking,0.8,CSE/IT,medium
+Q20,"I remain focused and motivated even when solving a problem takes a long time",T7,Persistence & Focus,0.85,ALL,low

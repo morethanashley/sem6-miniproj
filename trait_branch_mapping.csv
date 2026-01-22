@@ -1,0 +1,17 @@
+branch,trait_code,importance
+CSE,T1,0.9
+CSE,T3,0.95
+CSE,T7,0.75
+CSE,T10,0.8
+IT,T1,0.85
+IT,T3,0.9
+IT,T10,0.75
+ECE,T6,0.95
+ECE,T2,0.8
+ECE,T5,0.75
+EEE,T5,0.95
+EEE,T8,0.9
+EEE,T2,0.75
+ME,T4,0.95
+ME,T8,0.9
+ME,T2,0.8

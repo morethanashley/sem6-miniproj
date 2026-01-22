@@ -1,0 +1,8 @@
+<h2>Recommended Branch: {{ result }}</h2>
+
+<h3>Confidence Scores</h3>
+<ul>
+{% for branch, score in scores.items() %}
+  <li>{{ branch }} : {{ "%.2f"|format(score) }}</li>
+{% endfor %}
+</ul>

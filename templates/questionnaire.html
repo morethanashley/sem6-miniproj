@@ -1,0 +1,15 @@
+<form method="post">
+  {% for q in questions %}
+    <p>{{ q.question_text }}</p>
+
+    {% for i in range(1,6) %}
+      <label>
+        <input type="radio" name="{{ q.question_id }}" value="{{ i }}" required>
+        {{ i }}
+      </label>
+    {% endfor %}
+    <hr>
+  {% endfor %}
+
+  <button>Submit</button>
+</form>
